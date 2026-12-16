@@ -1,0 +1,13 @@
+# secrets: the battle.training account key lives only here
+.env
+.env.*
+!.env.example
+
+# downloaded platform files (SDK, starter, rules, ladder snapshots): fetch them yourself, see README
+vendor/
+
+# local test output (large JSON); the README keeps the tables
+results/
+
+node_modules/
+*.log
